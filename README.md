@@ -92,7 +92,4 @@ Created as a portfolio project to demonstrate SQL proficiency for data analyst p
 ---
 
 *Feel free to fork this project and customize it with your own financial data!*
-```
-
-
 
